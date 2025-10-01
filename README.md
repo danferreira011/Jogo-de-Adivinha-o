@@ -31,3 +31,5 @@ Este projeto faz parte da Semana 2 do curso "DevOps: Administração, operação
 ## Deploy
 
 Este projeto pode ser facilmente publicado na web utilizando a Vercel.
+
+Confira: https://jogoadivinha-two.vercel.app/
